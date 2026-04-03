@@ -1,0 +1,54 @@
+# PYTHON
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# 🔐 ENV / SECRETS
+.env
+.env.*
+*.env
+
+# API keys / configs
+config.py
+
+# 📁 GENERATED FILES
+*.log
+*.tmp
+*.cache
+
+
+# 📄 OUTPUT FILES
+*.docx
+*.pdf
+*.xlsx
+
+
+# 🖼️ EXTRACTED IMAGES (VERY IMPORTANT)
+extracted_images/
+*.png
+*.jpg
+*.jpeg
+
+
+# 🧠 MODEL / CACHE FILES
+*.bin
+*.pt
+*.pth
+
+
+
+# 🧰 IDE / EDITOR
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
